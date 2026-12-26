@@ -1,0 +1,6 @@
+Build/
+build.log
+xcuserdata/
+.DS_Store
+__pycache__/
+Assets/Form/world.form

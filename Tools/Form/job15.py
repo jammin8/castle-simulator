@@ -1,0 +1,3 @@
+import json,os
+R=os.path.expanduser("~/.t3/scratch/vesper-form/team/valley/r14"); F=os.path.expanduser("~/.t3/scratch/vesper-form/team/ways/mine240/front-14.v5.json"); n=R+"/now/"
+json.dump(dict(grid=dict(x0=-256,z0=-312,nz=1153,nx=1025,step=.5),height=n+"inner.f32",kind=n+"inner-kind.u8",damp=n+"inner-damp.u8",depth=n+"inner-depth.u8",wet=n+"mask-wet-ground.u8",ways=R+"/ways.json",plan=R+"/plan.json",places=R+"/places.json",water=R+"/water.json",front=R+"/front.json",stands=F,lanes=os.path.expanduser("~/.t3/scratch/vesper-land/share/frame-lines-14.json"),mesh=R+"/out/land.vmsh",edge=28,ditch=[-46,56,-118.5,-110],rings=[[-20,87,14],[11.5,81,8],[-33,104,6]],fixed_ways={"sunk-lane":3,"till-bank":3,"moraine":22},turf_share=.33),open("r14.json","w"),indent=1)

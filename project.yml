@@ -1,0 +1,23 @@
+name: Vesper
+targets:
+  Vesper:
+    type: application
+    platform: macOS
+    deploymentTarget: "15.0"
+    sources: [Sources]
+    info:
+      path: Info.plist
+      properties:
+        CFBundleIconFile: Vesper.icns
+        LSApplicationCategoryType: public.app-category.strategy-games
+        LSSupportsGameMode: true
+        GCSupportsGameMode: true
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: local.vesper.reach
+      PRODUCT_NAME: Vesper Reach
+      SWIFT_VERSION: "5.0"
+      GENERATE_INFOPLIST_FILE: YES
+      CODE_SIGN_IDENTITY: "-"
+      CODE_SIGN_STYLE: Manual
+      INFOPLIST_KEY_NSHumanReadableCopyright: "Vesper Reach"
+      INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.strategy-games

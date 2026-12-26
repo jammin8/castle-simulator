@@ -1,0 +1,19 @@
+alhama mesh.glb https://zenodo.org/api/records/21528061/files/810dea5569b841c3ab20442c9d471e5a.glb/content
+calascio mesh.glb https://zenodo.org/api/records/10265012/files/a2c736d016994ca7b90561516ded119a.glb/content
+enciso mesh.glb https://zenodo.org/api/records/10294621/files/88f66b29ea6f41c88941c59bd58db728.glb/content
+aragon mesh.glb https://zenodo.org/api/records/21492583/files/1aae9b442a724494b8d8346717b3f49b.glb/content
+drachenfels mesh.glb https://zenodo.org/api/records/10242119/files/9545d14f63d64bbb8c5657519d06e6fc.glb/content
+sanjacinto-8 cloud.laz https://opentopography.s3.sdsc.edu/dataspace/OTDS.072020.26911.2/pointcloud/SJ1601_8_SfM-17-07-12p.laz
+sanjacinto-13 cloud.laz https://opentopography.s3.sdsc.edu/dataspace/OTDS.072020.26911.2/pointcloud/SJ1601_13_SfM-17-07-12p.laz
+obergurgl cloud.las https://download.pangaea.de/dataset/898939/files/20190618_rotmoos_rockfall_THPG.zip 0-76274085
+hohenecken mesh.zip https://heidata.uni-heidelberg.de/api/access/datafile/11766
+piz-err mesh.obj https://zenodo.org/api/records/23060929/files/export.zip/content 6413580-125761428
+sangabriel-1706 cloud.laz https://opentopography.s3.sdsc.edu/dataspace/OTDS.072020.26911.2/pointcloud/SG1706_1_SfM-18-08-15p.laz
+granier cloud.asc https://zenodo.org/api/records/2789093/files/Granier_2017.01.19.asc/content
+sangabriel-1609 cloud.laz https://opentopography.s3.sdsc.edu/dataspace/OTDS.072020.26911.2/pointcloud/SG1609_2_SfM-16-08-15p.laz
+daycreek cloud.laz https://opentopography.s3.sdsc.edu/dataspace/OTDS.052021.26911.1/pointcloud/Dayck8-15-18_allpts_SFM_cloud_epsg26911.laz
+beilstein mesh.zip https://heidata.uni-heidelberg.de/api/access/datafile/11762
+labwall wall2.zip https://zenodo.org/api/records/7713700/files/Wall%202.zip/content
+labwall wall1.zip https://zenodo.org/api/records/7713700/files/Wall%201.zip/content
+hochvogel cloud.ply https://zenodo.org/api/records/16631844/files/2023_HV40_point_cloud.ply/content
+perlenberg mesh.zip https://heidata.uni-heidelberg.de/api/access/datafile/11768

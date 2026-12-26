@@ -1,0 +1,91 @@
+[
+ {
+  "name": "South wood",
+  "x": [
+   -98,
+   -60
+  ],
+  "z": [
+   152,
+   190
+  ],
+  "trees": 126,
+  "crowns": 0.95,
+  "free": [
+   0.6,
+   0.9
+  ],
+  "why": "the host's late companies wait here from the start of the night",
+  "next": {
+   "order": 1,
+   "where": "castle side, north-east edge first",
+   "add": "young beech and hornbeam with dead leaves, holly and yew at the edges, some spruce"
+  }
+ },
+ {
+  "name": "Wood above the Pass road",
+  "x": [
+   40,
+   68
+  ],
+  "z": [
+   -298,
+   -270
+  ],
+  "trees": 61,
+  "crowns": 0.95,
+  "free": [
+   0.6,
+   0.9
+  ],
+  "why": "the host's late companies wait here from the start of the night",
+  "next": {
+   "order": 2,
+   "add": "young beech and hornbeam with dead leaves, holly and yew at the edges, some spruce"
+  }
+ },
+ {
+  "name": "East end of the Old Dam",
+  "x": [
+   42,
+   66
+  ],
+  "z": [
+   190,
+   214
+  ],
+  "trees": 28,
+  "crowns": 0.9,
+  "free": [
+   0.6,
+   0.95
+  ],
+  "why": "waiting place, thinner",
+  "next": {
+   "order": 3,
+   "add": "young beech and hornbeam with dead leaves, holly and yew at the edges, some spruce, alder where wet"
+  }
+ },
+ {
+  "name": "River wood",
+  "x": [
+   54,
+   78
+  ],
+  "z": [
+   154,
+   178
+  ],
+  "trees": 39,
+  "crowns": 0.83,
+  "free": [
+   0.6,
+   0.95
+  ],
+  "why": "waiting place, thinner",
+  "next": {
+   "order": 4,
+   "add": "young beech and hornbeam with dead leaves, holly and yew at the edges, some spruce, alder where wet"
+  }
+ }
+]

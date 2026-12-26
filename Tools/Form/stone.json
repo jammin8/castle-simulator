@@ -1,0 +1,802 @@
+{
+ "styles": {
+  "rubble": {
+   "age": 0.8,
+   "lay": "wild",
+   "course": 0.38,
+   "vary": 0.42,
+   "wide0": 0.19,
+   "wide1": 0.56,
+   "high0": 0.11,
+   "high1": 0.25,
+   "joint": 0.018,
+   "sink": 0.016,
+   "edge": 0.036,
+   "wear": 0.02,
+   "chip": 0.2,
+   "proud": 0.014,
+   "lean": 0.14,
+   "belly": 0.008,
+   "rough": 0.005,
+   "wave": 0.022,
+   "round": 0.028,
+   "shake": 0.008,
+   "quoin0": 0.34,
+   "quoin1": 0.62,
+   "pins": 0.7,
+   "warp": 0.017,
+   "lost": 0.004,
+   "skew": 0.032,
+   "corner": 0.5,
+   "bare": 1.4,
+   "bald": 0.74
+  },
+  "poor": {
+   "like": "rubble",
+   "wide0": 0.12,
+   "wide1": 0.36,
+   "high0": 0.07,
+   "high1": 0.18,
+   "joint": 0.024,
+   "sink": 0.03,
+   "proud": 0.02,
+   "mixed": 0,
+   "tall": 0.05,
+   "skew": 0.03,
+   "quoin0": 0.2,
+   "quoin1": 0.4,
+   "warp": 0.03
+  },
+  "coursed": {
+   "like": "rubble",
+   "lay": "course",
+   "course": 0.27,
+   "vary": 0.24,
+   "wide0": 0.24,
+   "wide1": 0.7,
+   "joint": 0.015,
+   "sink": 0.013,
+   "edge": 0.032,
+   "wear": 0.01,
+   "proud": 0.009,
+   "lean": 0.105,
+   "belly": 0.006,
+   "rough": 0.0045,
+   "wave": 0.016,
+   "round": 0.012,
+   "shake": 0.005,
+   "pins": 0.4,
+   "warp": 0.018,
+   "lost": 0.002
+  },
+  "squared": {
+   "like": "coursed",
+   "lean": 0.05,
+   "belly": 0.002,
+   "edge": 0.016,
+   "wave": 0.006,
+   "round": 0.004,
+   "nick": 0.9,
+   "tight": 0.22,
+   "spall": 0.13
+  },
+  "ashlar": {
+   "age": 0.5,
+   "like": "coursed",
+   "course": 0.33,
+   "vary": 0.12,
+   "wide0": 0.38,
+   "wide1": 0.95,
+   "joint": 0.009,
+   "sink": 0.009,
+   "edge": 0.012,
+   "wear": 0.007,
+   "chip": 0.14,
+   "proud": 0.004,
+   "lean": 0.006,
+   "belly": 0.002,
+   "rough": 0.0028,
+   "wave": 0.007,
+   "round": 0.004,
+   "shake": 0.002,
+   "pins": 0,
+   "warp": 0.012,
+   "lost": 0.001,
+   "ring": 0.55,
+   "wedge": 0.3,
+   "bald": 0,
+   "bare": 0.5
+  },
+  "coping": {
+   "like": "ashlar",
+   "age": 0,
+   "lay": "slab",
+   "wide0": 0.55,
+   "wide1": 1.05,
+   "wear": 0.014,
+   "edge": 0.02,
+   "thick": 0.16,
+   "warp": 0.028,
+   "proud": 0.012,
+   "lean": 0.016,
+   "bald": 0,
+   "bare": 0.5
+  },
+  "step": {
+   "like": "coping",
+   "wide0": 0.9,
+   "wide1": 1.5,
+   "tread": 0.028,
+   "wear": 0.018,
+   "edge": 0.028,
+   "thick": 0,
+   "bald": 0,
+   "bare": 0.5
+  },
+  "paving": {
+   "like": "coursed",
+   "age": 0,
+   "lay": "course",
+   "course": 0.46,
+   "vary": 0.3,
+   "wide0": 0.32,
+   "wide1": 0.85,
+   "joint": 0.02,
+   "sink": 0.016,
+   "edge": 0.026,
+   "proud": 0.01,
+   "lean": 0.018,
+   "belly": 0.008,
+   "round": 0.026,
+   "pins": 0.5,
+   "warp": 0.02,
+   "bald": 0,
+   "bare": 0.5
+  },
+  "road": {
+   "like": "paving",
+   "way": 1,
+   "course": 0.72,
+   "vary": 0.35,
+   "wide0": 0.2,
+   "wide1": 0.68,
+   "mend": 0.55,
+   "edge": 0.034,
+   "belly": 0.012,
+   "proud": 0.014,
+   "lean": 0.03,
+   "round": 0.034,
+   "ruts": 0.085,
+   "gauge": 1.42,
+   "sag": 0.05,
+   "drop": 0.1,
+   "crack": 0.09,
+   "lost": 0.006,
+   "hole": 0.5,
+   "chip": 0.35,
+   "warp": 0.022,
+   "lay": "rubble",
+   "high0": 0.17,
+   "high1": 0.46,
+   "wave": 0.035
+  },
+  "foot": {
+   "like": "rubble",
+   "wide0": 0.32,
+   "wide1": 0.85,
+   "high0": 0.13,
+   "high1": 0.26,
+   "joint": 0.014,
+   "sink": 0.014,
+   "quoin0": 0.3,
+   "quoin1": 0.5,
+   "tall": 0.0
+  },
+  "drystone": {
+   "like": "rubble",
+   "age": 0,
+   "course": 0.32,
+   "wide0": 0.12,
+   "wide1": 0.48,
+   "high0": 0.07,
+   "high1": 0.24,
+   "joint": 0.026,
+   "sink": 0.034,
+   "proud": 0.02,
+   "pins": 0.9,
+   "lost": 0.008,
+   "bald": 0
+  },
+  "block": {
+   "like": "ashlar",
+   "age": 0,
+   "lay": "whole",
+   "wear": 0.016,
+   "edge": 0.026,
+   "chip": 0.4,
+   "warp": 0.006,
+   "bald": 0,
+   "bare": 0.5
+  },
+  "slate": {
+   "like": "paving",
+   "course": 0.3,
+   "vary": 0.22,
+   "wide0": 0.21,
+   "wide1": 0.46,
+   "joint": 0.006,
+   "sink": 0.018,
+   "edge": 0.008,
+   "proud": 0.012,
+   "lean": 0.03,
+   "belly": 0,
+   "round": 0.006,
+   "pins": 0,
+   "warp": 0.02,
+   "lost": 0.03,
+   "hole": 0.35,
+   "lap": 0.018,
+   "slip": 0.09,
+   "skew": 0.02,
+   "wear": 0.006,
+   "rough": 0.003,
+   "bald": 0,
+   "bare": 0.5,
+   "fine": 0.5
+  },
+  "shingle": {
+   "like": "slate",
+   "wide0": 0.09,
+   "wide1": 0.22,
+   "joint": 0.007,
+   "sink": 0.016,
+   "edge": 0.006,
+   "lean": 0.05,
+   "lap": 0.02,
+   "slip": 0.07,
+   "lost": 0.02,
+   "rough": 0.004
+  },
+  "ridge": {
+   "like": "coping",
+   "wide0": 0.35,
+   "wide1": 0.6,
+   "edge": 0.014,
+   "wear": 0.01,
+   "warp": 0.02
+  },
+  "beam": {
+   "like": "block",
+   "edge": 0.016,
+   "wear": 0.012,
+   "chip": 0.15,
+   "warp": 0.02,
+   "rough": 0.004,
+   "wave": 0.012
+  },
+  "thatch": {
+   "like": "block",
+   "edge": 0.03,
+   "wear": 0.02,
+   "chip": 0,
+   "warp": 0.0,
+   "proud": 0,
+   "lean": 0,
+   "rough": 0.022,
+   "wave": 0.05
+  },
+  "road2": {
+   "like": "road",
+   "way": 2,
+   "ruts": 0
+  },
+  "kerb": {
+   "like": "block",
+   "wear": 0.032,
+   "edge": 0.05,
+   "chip": 0.8,
+   "warp": 0.02,
+   "rough": 0.008
+  },
+  "worn arris": {
+   "like": "ashlar",
+   "wear": 0.027,
+   "edge": 0.03,
+   "chip": 0.5,
+   "warp": 0.03
+  },
+  "tower rubble": {
+   "like": "rubble",
+   "age": 0.45,
+   "worn": 0.85
+  },
+  "tower coursed": {
+   "like": "rubble",
+   "age": 0.45,
+   "worn": 0.85,
+   "course": 0.34,
+   "vary": 0.4,
+   "wide0": 0.22,
+   "wide1": 0.78,
+   "high0": 0.14,
+   "high1": 0.29,
+   "joint": 0.015,
+   "sink": 0.018,
+   "round": 0.018,
+   "lean": 0.022,
+   "skew": 0.02,
+   "warp": 0.02,
+   "pins": 0.45
+  },
+  "tower ashlar": {
+   "like": "coursed",
+   "age": 0.4,
+   "worn": 0.9,
+   "course": 0.32,
+   "vary": 0.42,
+   "wide0": 0.24,
+   "wide1": 1.0,
+   "joint": 0.012,
+   "sink": 0.014,
+   "edge": 0.016,
+   "round": 0.009,
+   "lean": 0.012,
+   "skew": 0.014,
+   "warp": 0.016,
+   "pins": 0.2,
+   "quoin0": 0.38,
+   "quoin1": 0.7
+  },
+  "tower coping": {
+   "like": "ashlar",
+   "age": 0,
+   "lay": "course",
+   "course": 0.34,
+   "vary": 0.2,
+   "wide0": 0.3,
+   "wide1": 0.62,
+   "wear": 0.014,
+   "edge": 0.02,
+   "warp": 0.024,
+   "proud": 0.012,
+   "lean": 0.014
+  }
+ },
+ "pieces": [
+  [
+   "*ridge*",
+   "roof",
+   "ridge"
+  ],
+  [
+   "wards:*ridge*",
+   "thatch",
+   "thatch"
+  ],
+  [
+   "yard/weaver*",
+   "roof",
+   "shingle"
+  ],
+  [
+   "yard/cordwainer*",
+   "roof",
+   "shingle"
+  ],
+  [
+   "yard/butcher*",
+   "roof",
+   "shingle"
+  ],
+  [
+   "yard/cow house*",
+   "roof",
+   "shingle"
+  ],
+  [
+   "yard/flour store*",
+   "roof",
+   "shingle"
+  ],
+  [
+   "yard/poultry house*",
+   "roof",
+   "shingle"
+  ],
+  [
+   "yard/cloth store*",
+   "roof",
+   "shingle"
+  ],
+  [
+   "yard/joiner's shed*",
+   "roof",
+   "shingle"
+  ],
+  [
+   "yard/apple store*",
+   "roof",
+   "shingle"
+  ],
+  [
+   "yard/pass stables*",
+   "roof",
+   "shingle"
+  ],
+  [
+   "yard/hay cote*",
+   "roof",
+   "shingle"
+  ],
+  [
+   "yard/*",
+   "roof",
+   "slate"
+  ],
+  [
+   "yard/*",
+   "timber",
+   "beam"
+  ],
+  [
+   "yard/*",
+   "thatch",
+   "thatch"
+  ],
+  [
+   "gate/*",
+   "timber",
+   "beam"
+  ],
+  [
+   "curtain:fallen/*",
+   "dressed",
+   "none"
+  ],
+  [
+   "curtain:footing/*",
+   "dressed",
+   "none"
+  ],
+  [
+   "curtain:wall/*",
+   "lower_course",
+   "foot"
+  ],
+  [
+   "curtain:wall/*",
+   "block",
+   "coursed"
+  ],
+  [
+   "curtain:wall/*",
+   "rubble",
+   "drystone"
+  ],
+  [
+   "keep/in-lords-hall",
+   "wall_face",
+   "none"
+  ],
+  [
+   "keep/in-great-chamber",
+   "wall_face",
+   "none"
+  ],
+  [
+   "keep/in-bedchamber",
+   "wall_face",
+   "none"
+  ],
+  [
+   "keep/in-chapel",
+   "wall_face",
+   "none"
+  ],
+  [
+   "keep/tower-old",
+   "lower_course",
+   "rubble"
+  ],
+  [
+   "keep/tower",
+   "wall_face",
+   "squared"
+  ],
+  [
+   "keep/chapel",
+   "wall_face",
+   "ashlar"
+  ],
+  [
+   "keep/hall",
+   "wall_face",
+   "squared"
+  ],
+  [
+   "place/beck-arch*",
+   "wall_face",
+   "coursed"
+  ],
+  [
+   "place/lime-kiln*",
+   "wall_face",
+   "coursed"
+  ],
+  [
+   "place/miners-tip*",
+   "rubble",
+   "none"
+  ],
+  [
+   "place/*",
+   "wall_face",
+   "drystone"
+  ],
+  [
+   "bridge/*",
+   "wall_face",
+   "coursed"
+  ],
+  [
+   "farm/5*",
+   "wall_face",
+   "drystone"
+  ],
+  [
+   "farm/7*",
+   "wall_face",
+   "drystone"
+  ],
+  [
+   "yard/dry*",
+   "rubble",
+   "drystone"
+  ],
+  [
+   "yard/yard works*",
+   "rubble",
+   "drystone"
+  ],
+  [
+   "yard/retaining*",
+   "rubble",
+   "drystone"
+  ],
+  [
+   "yard/garden*",
+   "rubble",
+   "drystone"
+  ],
+  [
+   "yard/constable's house*",
+   "wall_face",
+   "coursed"
+  ],
+  [
+   "yard/storehouse*",
+   "wall_face",
+   "coursed"
+  ],
+  [
+   "yard/pass lodging*",
+   "wall_face",
+   "coursed"
+  ],
+  [
+   "yard/kitchen*",
+   "wall_face",
+   "coursed"
+  ],
+  [
+   "yard/guest house*",
+   "wall_face",
+   "coursed"
+  ],
+  [
+   "yard/keep stair*",
+   "wall_face",
+   "coursed"
+  ],
+  [
+   "yard/armoury*",
+   "wall_face",
+   "coursed"
+  ],
+  [
+   "yard/burnt house*",
+   "wall_face",
+   "rubble"
+  ],
+  [
+   "yard/old hall*",
+   "wall_face",
+   "drystone"
+  ],
+  [
+   "yard/old footing*",
+   "lower_course",
+   "drystone"
+  ],
+  [
+   "yard/*",
+   "lower_course",
+   "rubble"
+  ],
+  [
+   "gate/*/renew*",
+   "wall_face",
+   "ashlar"
+  ],
+  [
+   "gate/9/healed*",
+   "wall_face",
+   "coursed"
+  ],
+  [
+   "gate/3/*",
+   "paving",
+   "road2"
+  ],
+  [
+   "gate/5/*",
+   "paving",
+   "road2"
+  ],
+  [
+   "gate/*",
+   "paving",
+   "road"
+  ],
+  [
+   "gate/*/kerb*",
+   "dressed",
+   "kerb"
+  ],
+  [
+   "gate/*/breast*",
+   "dressed",
+   "kerb"
+  ],
+  [
+   "gate/1/outer",
+   "opening",
+   "worn arris"
+  ],
+  [
+   "gate/1/inner",
+   "opening",
+   "worn arris"
+  ],
+  [
+   "gate/1/rear",
+   "opening",
+   "worn arris"
+  ],
+  [
+   "gate/*/hood*",
+   "dressed",
+   "kerb"
+  ],
+  [
+   "gate/1/*",
+   "wall_face",
+   "ashlar"
+  ],
+  [
+   "gate/4/*",
+   "wall_face",
+   "coursed"
+  ],
+  [
+   "gate/8/*",
+   "wall_face",
+   "coursed"
+  ],
+  [
+   "keep/tower-top",
+   "wall_face",
+   "squared"
+  ],
+  [
+   "keep/buttress-*",
+   "wall_face",
+   "ashlar"
+  ],
+  [
+   "keep/in-chapel",
+   "rubble",
+   "none"
+  ],
+  [
+   "keep/louvre-*",
+   "roof",
+   "shingle"
+  ],
+  [
+   "towers:tower/13",
+   "wall_face",
+   "tower ashlar"
+  ],
+  [
+   "towers:tower/12",
+   "wall_face",
+   "tower coursed"
+  ],
+  [
+   "towers:tower/11",
+   "wall_face",
+   "tower coursed"
+  ],
+  [
+   "towers:tower/5",
+   "wall_face",
+   "tower coursed"
+  ],
+  [
+   "towers:tower/7",
+   "wall_face",
+   "tower coursed"
+  ],
+  [
+   "towers:tower/15",
+   "wall_face",
+   "tower coursed"
+  ],
+  [
+   "towers:*",
+   "wall_top",
+   "tower coping"
+  ],
+  [
+   "towers:*",
+   "wall_face",
+   "tower rubble"
+  ],
+  [
+   "*",
+   "wall_face",
+   "rubble"
+  ],
+  [
+   "*",
+   "lower_course",
+   "coursed"
+  ],
+  [
+   "*",
+   "rubble",
+   "rubble"
+  ],
+  [
+   "*",
+   "opening",
+   "ashlar"
+  ],
+  [
+   "*",
+   "wall_top",
+   "coping"
+  ],
+  [
+   "*",
+   "paving",
+   "paving"
+  ],
+  [
+   "*",
+   "step",
+   "step"
+  ],
+  [
+   "*",
+   "dressed",
+   "block"
+  ],
+  [
+   "*",
+   "roof",
+   "slate"
+  ]
+ ]
+}

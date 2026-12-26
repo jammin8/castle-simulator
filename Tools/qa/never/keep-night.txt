@@ -1,0 +1,140 @@
+
+extension Game {
+  @MainActor func tryKeeping(_ part: String) async {
+    func end(_ line: String, _ code: Int32) -> Never { print(line); fflush(stdout); _exit(code) }
+    func say(_ s: String) { print("keep \(part): \(s)"); fflush(stdout) }
+    func pause(_ s: Double) async { try? await Task.sleep(nanoseconds: UInt64(s * 1e9)) }
+    func until(_ what: String, _ s: Double, _ done: () -> Bool) async {
+      let begun = CACurrentMediaTime()
+      while !done() {
+        if CACurrentMediaTime() - begun > s { end("keep FAULT: \(what) did not come within \(Int(s)) s", 1) }
+        await pause(0.03)
+      }
+    }
+    func found(_ id: String) -> CGRect? { hud.wake(); hud.refresh(); return hud.controls.first { $0.id == id && $0.enabled }?.rect }
+    func press(_ id: String) async {
+      await until("the button \(id)", 10) { found(id) != nil }
+      let r = found(id)!, p = CGPoint(x: r.midX, y: r.midY)
+      let begun = CACurrentMediaTime()
+      for kind in [NSEvent.EventType.leftMouseDown, .leftMouseUp] {
+        guard let e = NSEvent.mouseEvent(with: kind, location: hud.convert(p, to: nil), modifierFlags: [], timestamp: ProcessInfo.processInfo.systemUptime, windowNumber: window.windowNumber, context: nil, eventNumber: 0, clickCount: 1, pressure: 1) else { continue }
+        if kind == .leftMouseDown { hud.mouseDown(with: e) } else { hud.mouseUp(with: e) }
+      }
+      say("\(id) took \(Int((CACurrentMediaTime() - begun) * 1000)) ms on the main thread")
+    }
+    func run(to minute: Double) async {
+      var n = 0, last = Int((siege?.clock ?? 0) / 60), was = keptAt
+      speed = 1
+      while let s = siege, s.winner == nil, s.clock < minute * 60 - 0.01 {
+        conduct(0.1)
+        if keptAt != was { was = keptAt; say(String(format: "saved by itself at %.1f s of battle, %.1f ms on the main thread", keptAt, keeper?.spent ?? -1)) }
+        if Int(s.clock / 60) != last { last = Int(s.clock / 60); say("minute \(last) ticks \(s.night.ticks) night \(String(s.course, radix: 16))") }
+        n += 1
+        if n % 40 == 0 { await pause(0.02) }
+      }
+    }
+    func picture(_ name: String) {
+      if let folder = ProcessInfo.processInfo.environment["VESPER_KEEP_PICTURES"] {
+        save("keep-\(name)")
+        try? FileManager.default.moveItem(atPath: "/tmp/vesper-keep-\(name).png", toPath: "\(folder)/\(name).png")
+      }
+    }
+    func again(_ file: String) {
+      keeper = NightKeeper(URL(fileURLWithPath: file))
+      openKept()
+    }
+    let folder = Game.keptFile!.deletingLastPathComponent().path
+    func kept() -> String {
+      keeper?.finish()
+      guard let d = try? Data(contentsOf: Game.keptFile!), let e = d.firstIndex(of: 10), let h = try? JSONDecoder().decode(NightKeeper.Head.self, from: d[..<e]) else { return "NO FILE" }
+      return "file: attacker \(h.attacker), watching \(h.watching), clock \(Int(((siege?.tuning.length ?? 3000) - h.left).rounded()))"
+    }
+    func eye() -> String { let p = field.pose; return String(format: "camera %.1f %.1f %.1f %.2f %.2f %.1f", p.x, p.z, p.rise, p.angle, p.pitch, p.distance) }
+    if part == "defend" || part == "watch" {
+      if part == "defend" { await press("command") }
+      await press(part)
+      if part == "defend" { await press("council begin") } else { await until("the night", 8) { siege != nil } }
+      await until("the lead-up", 8) { (prelude?.clock ?? 0) > 1 }
+      speed = 4
+      await until("the battle", 60) { (prelude == nil || prelude?.stage == .battle) && (siege?.clock ?? 0) > 0 }
+      paused = true
+      await run(to: 1)
+      say("before anything: \(kept())")
+      if part == "defend" {
+        hud.move(CameraPose(x: -20, z: -30, rise: 8, angle: 2.4, pitch: 0.5, distance: 40))
+        await pause(0.5)
+        window.miniaturize(nil)
+        await pause(1.5)
+        say("minimised \(window.isMiniaturized), clock \(Int(siege!.clock)); \(kept())")
+        window.deminiaturize(nil)
+        await run(to: 2)
+        NSApp.hide(nil)
+        await pause(1.5)
+        say("hidden \(NSApp.isHidden), clock \(Int(siege!.clock)); \(kept())")
+        NSApp.unhideWithoutActivation()
+        await run(to: 2.5)
+        say(eye())
+        await press("menu")
+        await pause(1)
+      }
+      say("quit at ticks \(siege!.night.ticks) night \(String(siege!.course, radix: 16))")
+      NSApp.terminate(nil)
+      return
+    }
+    if part == "first" {
+      await press("command")
+      await press("attack")
+      await until("the plan", 8) { found("council begin") != nil }
+      await press("council begin")
+      await until("the lead-up", 8) { (prelude?.clock ?? 0) > 1 }
+      speed = 4
+      await until("the battle", 60) { (prelude == nil || prelude?.stage == .battle) && (siege?.clock ?? 0) > 0 }
+      paused = true
+      await run(to: 10.02)
+      keeper?.finish()
+      try? FileManager.default.copyItem(atPath: Game.keptFile!.path, toPath: folder + "/ten.json")
+      await run(to: 16)
+      say("quit at ticks \(siege!.night.ticks) night \(String(siege!.course, radix: 16))")
+      NSApp.terminate(nil)
+      return
+    }
+    if part == "second" {
+      for name in ["damaged", "older", "older-shape", "empty"] {
+        again("\(folder)/\(name).json")
+        await until("the line for \(name)", 10) { keeper?.note != nil && keeper?.head == nil }
+        await pause(3)
+        say("\(name): \"\(keeper?.note ?? "")\" continue shown \(found("continue") != nil), file moved \(!FileManager.default.fileExists(atPath: "\(folder)/\(name).json"))")
+        if name == "older" { picture("menu-older") }
+      }
+      again(Game.keptFile!.path)
+    }
+    await until("Continue", 10) { found("continue") != nil }
+    say("the menu says \(keeper?.head.map { "attacker \($0.attacker), \(Int(($0.left / 60).rounded())) min left" } ?? "nothing")")
+    await pause(4)
+    picture("menu-\(part)")
+    await press("continue")
+    guard let s = siege, !menu else { end("keep FAULT: Continue did not open the night", 1) }
+    paused = true
+    say("continued at ticks \(s.night.ticks) night \(String(s.course, radix: 16)) seed \(s.start.seed) attacker \(s.start.attacker) difficulty \(difficulty) sky \(String(format: "%.1f", field.sky.elapsed))")
+    say("\(eye()), watching \(watching), film \(filming)")
+    if part == "end" {
+      say("before the end: file there \(FileManager.default.fileExists(atPath: Game.keptFile!.path)), clock \(Int(s.clock))")
+      await run(to: 60)
+      keeper?.finish()
+      say("ended \(String(describing: s.ending)) at \(Int(s.clock)) s: file there \(FileManager.default.fileExists(atPath: Game.keptFile!.path))")
+      keepNight()
+      keeper?.finish()
+      say("asked to save after the end: file there \(FileManager.default.fileExists(atPath: Game.keptFile!.path))")
+      hud.openMenu()
+      await pause(1)
+      say("menu: continue shown \(found("continue") != nil)")
+    } else if part == "second" { await run(to: 16) } else {
+      paused = false
+      let seen = pace.read()
+      await pause(8)
+      say("eight seconds of play after Continue: \(pace.read() - seen) pictures, clock \(Int(siege!.clock)), \(crowd?.soldiers.count ?? 0) soldiers")
+      picture("play")
+    }
+    end("keep OK \(part)", 0)
+  }
+}

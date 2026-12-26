@@ -1,0 +1,38 @@
+parts
+run:bash Tools/Form/wild_test.sh > Build/Form/try/wild/test.txt 2>&1
+build:rav:-92,-30,-112,70:.5:shelters,sally,tumble,water-rill,water-alders
+shoot:rav:rav
+shoot:rav:ril
+shoot:rav:tum
+build:sec:-156,-12,-92,-64:.5:secret
+shoot:sec:sec
+shoot:sec:fox
+build:scut:-156,-12,-92,-66:.5:secret:Secret way
+shoot:scut:cut
+build:hall:-106,-56,-80,10:.5:hall,squint
+shoot:hall:hal
+shoot:hall:squ
+build:ald:-100,40,50,150:.5:water-alders,water-rill
+shoot:ald:ald
+shoot:ald:bri
+build:low:22,124,-34,164:.5:water-bar,water-meadow,water-camp,shelters
+shoot:low:low
+shoot:low:ban
+build:roo:108,154,-36,0:.4:lockstone,water-bar
+shoot:roo:roo
+build:gorge:66,112,-128,-24:.45:water-lantern,water-gorge,force,wedge,stair
+shoot:gorge:gor
+shoot:gorge:ket
+build:west:-160,-84,8,78:.5:water-west,water-cleave,chimneys
+shoot:west:wes
+shoot:west:cle
+build:lantern:108,146,-182,-138:.45:water-lantern
+shoot:lantern:lan
+build:pinch:-84,-24,-204,-164:.5:water-west,water-pinch
+shoot:pinch:pin
+build:cold:-190,-120,20,110:.5:shelters,chimneys,water-west,water-cleave
+shoot:cold:col
+shoot:cold:sch
+build:exit:-110,-25,-10,112:.5:sally,water-rill,water-alders
+shoot:exit:exi
+run:nice python Tools/Form/wild_ways.py > Build/Form/try/wild/ways.txt 2>&1; cp Build/Form/wild-ways.json Build/Form/water.json Build/Form/river-trods.json Build/Form/try/wild/

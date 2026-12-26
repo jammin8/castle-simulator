@@ -1,0 +1,98 @@
+low-over fly 60 26 128 90 -5 50 55 sun=left
+low-ford stand 91 - 47 99 -5 56 50 man=94,51
+low-fordw stand 104 - 59 95 -5 52 50 sun=right man=100,55
+low-mill stand 98 - 30 108 -5 22 50 man=101,27
+low-bend fly 100 4 88 84 -6 72 55 sun=left
+low-isle fly 62 1.5 84 74 -6 96 50 man=68,89
+low-slip fly 78 12 60 124 6 75 45 sun=left
+low-near stand 99 - 8 104 -5 16 60 sun=left
+low-boul stand 82 - -26 86 -4 -36 60 sun=left
+gor-force stand 84.6 - -58.5 87.4 1.5 -70 65 sun=left man=84.4,-62.6
+gor-two stand 86.2 - -64.4 87.6 1 -71 75 sun=right
+gor-behind fly 88.1 .9 -71.3 86.0 0.4 -65 85 sun=right
+gor-top fly 80 14 -58 88 0 -70 55 sun=left
+gor-lip stand 88.6 - -76 87 3 -66 65 sun=right
+gor-in stand 86.6 - -53 84.5 -.6 -43 70 sun=left
+gor-mouth stand 85.2 - -30 85.6 0 -42 60 sun=left man=84.6,-35
+gor-plan fly 86 45 -52 86 0 -52.5 60 sun=left
+gor-cut cut 86 0 -50 80 1 -52 50 cut=85,0,-50,0,0,1 wide=24
+gor-cutf cut 80 1 -66 88 1 -66 50 cut=87.4,0,-68,1,0,0 wide=26
+lan-foot stand 125.4 - -153.6 132.6 29 -162.6 70 sun=left man=127.6,-157.4
+lan-air fly 112 34 -140 133 27 -163 45 sun=left
+lan-top fly 141 46 -176 132 30 -160 60 sun=right
+wes-foot fly -131.5 23 36 -141 36 21 75 sun=left man=-136.6,27.4
+wes-air fly -112 40 40 -141 33 24 45 sun=left
+wes-cut cut -128 34 40 -140 34 26 50 cut=-140.6,0,21,.8,0,-.6 wide=34
+cle-in stand -101 - 52 -112 9.5 47.4 70 sun=left
+cle-mouth stand -90 - 58 -103 9 50.5 60 sun=left man=-94.4,55.4
+cle-chim stand -129.6 - 39.4 -139 25 34.3 70 sun=right man=-133.2,37.4
+cle-plan fly -118 60 46.6 -118 10 46 60 sun=left
+cle-air fly -88 34 74 -122 16 43 45 sun=left
+pin-in stand -39 - -184.6 -47 23 -181 70 sun=left
+pin-mouth stand -29 - -189 -40 19 -184 60 sun=left man=-33,-186
+pin-fall fly -57 32 -177.6 -68.4 34 -182.6 75 sun=right man=-61.6,-181.2
+pin-plan fly -48 62 -181 -48 20 -181.4 60 sun=left
+sec-mouth fly -153 49 -82 -145 46.6 -84.4 65 sun=left
+sec-room fly -99.2 16.6 -78.9 -94 15.8 -77.6 85
+sec-cut fly -83.6 12.7 -77.2 -78 9.8 -78 80
+sec-neck fly -58.4 5.0 -78.2 -53 4.9 -78.2 80
+sec-stair fly -50.4 8.3 -78.4 -45 11.6 -78.8 80
+ket-near stand 95.4 - -101 91.6 9 -108 65 sun=left man=93.6,-104.6
+ket-air fly 100 22 -98 91.6 8 -107 55 sun=left
+ket-plan fly 92 34 -107 92 8 -107.3 50 sun=left
+bri-side stand 6 - 118 0 -3 131 50 sun=left man=3.4,125
+bri-near stand -3.4 - 126.6 .2 -4 131 60 sun=right
+bri-plan fly 0 30 131 0 4 130.7 45 sun=left
+rav-floor stand -64 - 20 -60 1 -4 65 sun=left man=-61.6,12
+rav-long fly -58 26 60 -62 0 -10 60 sun=left
+rav-north stand -62 - -34 -60 3 -60 65 sun=right man=-61,-42
+rav-air fly -30 40 10 -64 2 -8 55 sun=left
+rav-near stand -59.6 - 34 -58.6 -.6 40 60 sun=left
+cle-rim fly -106 24 58 -116 14 46.4 50 sun=left
+cle-low stand -112.6 - 46.8 -117 12 45 75 sun=left
+wes-pool fly -133 25 31 -141 29 21 60 sun=left man=-135.6,27.6
+wes-lip fly -131 40 30 -140 30 24.5 45 sun=left
+wes-side fly -133 32 18 -140.5 31 23.5 60 sun=right
+ban-bend stand 88 - -20 96 -4 -9 60 sun=left man=92,-14
+ban-near stand 95.4 - -12 97.6 -4 -6 70 sun=left
+ban-air fly 82 8 -20 99 -4 -4 60 sun=left
+ban-plan fly 97 40 -4 97 -4 -4.2 60 sun=left
+cut-long fly -81 26 28 -81 24 -78 58 sun=left
+cut-up fly -121 33 -22 -121 32 -82 46 sun=left
+cut-mid fly -98 15 -48 -98 15 -78 60 sun=left
+cut-low fly -68 7 -44 -68 7.5 -78 58 sun=left
+cut-end fly -34 13 -48 -34 12 -78 62 sun=left
+cut-room fly -97 17.6 -71 -97 16.4 -78 60 sun=left man=-95.6,-78.3
+cut-neck fly -54 5.6 -71 -54 5.4 -78 60 sun=left
+hal-low stand -60.5 - -63.4 -68 7.2 -63.7 65 sun=left man=-65.2,-62.4
+hal-up stand -86.2 - -46.6 -87.4 18.6 -53.4 65 sun=left man=-86.8,-50.8
+hal-cut fly -76 14 -38 -76 11 -62 55 sun=left
+hal-in fly -70.6 9.6 -62.6 -80 10.2 -61 85 man=-77.6,-62.2
+hal-back fly -81.6 11.6 -60.9 -72 9.6 -62 85
+squ-in stand -91.6 - 5 -93.6 10.6 -1 70 sun=left man=-92.6,1.4
+squ-plan fly -96 42 -12 -96 12 -12.3 55 sun=left
+squ-air fly -84 26 2 -97 13 -14 50 sun=left
+ald-bank stand -66 - 82 -60 -2.5 92 60 sun=left man=-62.5,88
+ald-low stand -47 - 102 -40 -4 112 60 sun=right man=-44,107
+ald-air fly -84 22 40 -60 -2 84 50 sun=left
+ril-near stand -59.6 - 34 -58.6 -.6 40 60 sun=left man=-57,38.5
+ril-low stand -47.5 - 76 -46.4 -1.6 84 60 sun=right man=-44.8,82
+tum-a stand -60 - 6 -57 2.5 -5 60 sun=left man=-58,1
+tum-b stand -62 - -48 -62.4 5.4 -62 60 sun=right man=-61,-54
+tum-c stand -60 - -80 -58 10 -93 60 sun=left man=-59.6,-85
+fox-near stand -144.4 - -91.4 -142.0 46.8 -86.0 60 sun=left man=-140.9,-88.6
+fox-side stand -147.5 - -89.5 -142.2 46.8 -86.0 50 sun=right man=-145,-87.6
+fox-air fly -150 53 -94 -141.6 46.5 -85.4 45 sun=left
+fox-drop fly -117.2 27.5 -82.5 -113.6 24.5 -81.9 85
+fox-hold fly -112.4 23.9 -81.2 -114.4 24.6 -82.1 85
+roo-wall fly 151 47.5 -5 141 37 -12.5 60 sun=left man=145.6,-9.4
+roo-air fly 160 62 6 138 26 -14 50 sun=left
+roo-in fly 134.4 6.2 -11 138.6 9 -16 85 man=135,-15.6
+roo-west fly 112 40 2 138 24 -14 55 sun=right
+exi-near stand -62.6 - 38.2 -72 1.4 36.8 60 sun=right man=-65.4,36.4
+exi-far fly -40 14 52 -68 1 36.5 44 sun=right man=-63.6,37.8
+exi-rill fly -85 14 78 -50 -3 40 50 sun=left
+col-far fly -138 48 92 -158 41 74 46 sun=left man=-154,77.5
+col-other fly -140 52 70 -158 41 74 46 sun=right man=-154,77.5
+sch-far fly -112 40 62 -140 26 34 46 sun=left
+sch-near stand -126 - 42 -134 20 37 60 sun=right man=-130,39.4

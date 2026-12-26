@@ -1,0 +1,16 @@
+man -20 7
+man 12 9
+man -9 14
+man 20 10
+man 2 18
+s50 clay 0 g3 56 0 9 -2 60 200 38
+w20 clay -20 g3 30 -20 g1 9 60 215 46
+e20 clay 20 g3 31 20 g1 10 60 140 46
+c20 clay -6 g4 31 -4 g0 11 60 215 46
+in_ditch clay -12 5.7 12 6 5.6 12 50 215 50
+ditch_front clay -20 15 30 4 7 9 55 215 44
+in_east clay 21 g1.7 13 33 g1 9 50 150 50
+near clay 16 g1.7 16 14 g0.8 9 62 200 50
+above clay 0 34 40 0 6 2 56 140 45
+wire20 wire -20 g3 30 -20 g1 9 60 215 46
+blind_s clay -14 g1.7 34 -11.2 6.7 21.9 60 215 46

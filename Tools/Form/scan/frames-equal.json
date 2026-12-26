@@ -1,0 +1,1386 @@
+[
+ {
+  "kind": "wall",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly 13.19 22.89 5.50 12.03 24.04 13.41 44",
+  "whole": false,
+  "edge": 0.046
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly -18.41 16.42 -0.11 -10.41 15.82 -0.13 44",
+  "whole": false,
+  "edge": 0.049
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly 31.50 14.27 -14.06 27.61 14.40 -7.08 44",
+  "whole": false,
+  "edge": 0.044
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly -17.55 21.10 6.04 -9.94 21.95 3.58 44",
+  "whole": true,
+  "edge": 0.053
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly -17.61 30.08 5.72 -9.82 29.67 7.52 44",
+  "whole": false,
+  "edge": 0.049
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/pusty-gate.vmsh",
+  "view": "fly 7.94 7.79 -1.54 0.16 7.62 0.32 44",
+  "whole": false,
+  "edge": 0.06
+ },
+ {
+  "kind": "foot",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly -0.81 11.65 -27.26 -6.36 10.89 -23.88 44",
+  "whole": false,
+  "edge": 0.046
+ },
+ {
+  "kind": "foot",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly 22.35 11.85 -18.89 18.24 11.01 -13.85 44",
+  "whole": false,
+  "edge": 0.044
+ },
+ {
+  "kind": "foot",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly -28.64 13.15 -6.84 -34.92 12.48 -5.18 44",
+  "whole": false,
+  "edge": 0.044
+ },
+ {
+  "kind": "foot",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly -16.55 13.15 0.81 -10.34 12.49 2.73 44",
+  "whole": false,
+  "edge": 0.049
+ },
+ {
+  "kind": "foot",
+  "mesh": "real/pusty-gate.vmsh",
+  "view": "fly -6.23 4.64 -9.60 -8.54 5.70 -3.53 44",
+  "whole": false,
+  "edge": 0.066
+ },
+ {
+  "kind": "foot",
+  "mesh": "real/pusty-gate.vmsh",
+  "view": "fly 11.97 3.96 3.62 5.56 4.45 4.74 44",
+  "whole": false,
+  "edge": 0.062
+ },
+ {
+  "kind": "foot",
+  "mesh": "real/pusty-gate.vmsh",
+  "view": "fly -6.55 7.24 6.06 -5.56 6.19 -0.36 44",
+  "whole": false,
+  "edge": 0.057
+ },
+ {
+  "kind": "top",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly 33.61 26.10 13.44 28.98 27.49 3.46 44",
+  "whole": false,
+  "edge": 0.047
+ },
+ {
+  "kind": "top",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly 24.28 26.56 4.82 24.93 27.44 -6.16 44",
+  "whole": false,
+  "edge": 0.047
+ },
+ {
+  "kind": "top",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly -21.06 31.69 -5.24 -10.23 33.84 -3.31 44",
+  "whole": false,
+  "edge": 0.045
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/burg-dill.vmsh",
+  "view": "fly -4.09 16.42 -20.30 -3.67 16.45 -12.31 44",
+  "whole": true,
+  "edge": 0.128
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/burg-dill.vmsh",
+  "view": "fly -7.51 22.21 -19.69 -4.76 22.02 -12.18 44",
+  "whole": false,
+  "edge": 0.122
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/burg-dill.vmsh",
+  "view": "fly -9.48 21.83 7.26 -5.57 21.86 0.28 44",
+  "whole": false,
+  "edge": 0.124
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/aragon.vmsh",
+  "view": "fly -13.07 10.60 -1.23 -5.36 12.03 0.90 44",
+  "whole": true,
+  "edge": 0.101
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/aragon.vmsh",
+  "view": "fly -22.47 5.83 -2.05 -14.76 6.86 0.08 44",
+  "whole": true,
+  "edge": 0.087
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/aragon.vmsh",
+  "view": "fly 22.77 3.45 -7.33 15.48 4.64 -4.03 44",
+  "whole": true,
+  "edge": 0.088
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/aragon.vmsh",
+  "view": "fly 12.49 6.83 -23.49 13.11 6.31 -15.52 44",
+  "whole": true,
+  "edge": 0.097
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/aragon.vmsh",
+  "view": "fly 11.67 20.25 -11.45 4.66 18.80 -7.59 44",
+  "whole": true,
+  "edge": 0.101
+ },
+ {
+  "kind": "top",
+  "mesh": "real/burg-dill.vmsh",
+  "view": "fly 0.99 26.24 -3.23 -6.95 26.15 -10.84 44",
+  "whole": false,
+  "edge": 0.123
+ },
+ {
+  "kind": "top",
+  "mesh": "real/burg-dill.vmsh",
+  "view": "fly -26.25 14.09 29.12 -18.84 14.32 20.99 44",
+  "whole": false,
+  "edge": 0.131
+ },
+ {
+  "kind": "top",
+  "mesh": "real/burg-dill.vmsh",
+  "view": "fly -2.13 27.24 -12.08 -0.52 28.54 -1.19 44",
+  "whole": false,
+  "edge": 0.12
+ },
+ {
+  "kind": "top",
+  "mesh": "real/aragon.vmsh",
+  "view": "fly -9.90 9.11 30.58 -10.29 9.75 19.59 44",
+  "whole": true,
+  "edge": 0.103
+ },
+ {
+  "kind": "top",
+  "mesh": "real/aragon.vmsh",
+  "view": "fly -7.68 11.65 -28.78 -11.59 11.53 -18.50 44",
+  "whole": true,
+  "edge": 0.091
+ },
+ {
+  "kind": "top",
+  "mesh": "real/aragon.vmsh",
+  "view": "fly 16.48 24.29 2.55 5.59 24.88 1.00 44",
+  "whole": true,
+  "edge": 0.093
+ },
+ {
+  "kind": "top",
+  "mesh": "real/aragon.vmsh",
+  "view": "fly -4.15 11.38 -28.64 -5.35 10.96 -17.70 44",
+  "whole": true,
+  "edge": 0.09
+ },
+ {
+  "kind": "cliff",
+  "mesh": "real/sanjacinto-13.vmsh",
+  "view": "fly 0.56 3.23 32.39 -8.31 6.25 19.42 44",
+  "edge": 0.087
+ },
+ {
+  "kind": "cliff",
+  "mesh": "real/sanjacinto-13.vmsh",
+  "view": "fly 21.01 27.09 -4.41 5.61 23.54 -6.92 44",
+  "edge": 0.09
+ },
+ {
+  "kind": "cliff",
+  "mesh": "real/sanjacinto-13.vmsh",
+  "view": "fly 28.34 -42.19 20.83 13.52 -43.91 15.06 44",
+  "edge": 0.089
+ },
+ {
+  "kind": "cliff",
+  "mesh": "real/sanjacinto-13.vmsh",
+  "view": "fly 33.55 -47.35 15.59 19.74 -51.98 8.98 44",
+  "edge": 0.091
+ },
+ {
+  "kind": "cliff",
+  "mesh": "real/sanjacinto-13.vmsh",
+  "view": "fly 27.70 -28.93 13.37 12.78 -33.57 9.90 44",
+  "edge": 0.09
+ },
+ {
+  "kind": "cliff",
+  "mesh": "real/sanjacinto-8.vmsh",
+  "view": "fly 9.65 18.82 -6.45 -5.87 14.91 -6.58 44",
+  "edge": 0.083
+ },
+ {
+  "kind": "cliff",
+  "mesh": "real/sanjacinto-8.vmsh",
+  "view": "fly 22.99 -19.07 -17.42 7.42 -15.41 -17.27 44",
+  "edge": 0.084
+ },
+ {
+  "kind": "cliff",
+  "mesh": "real/sanjacinto-8.vmsh",
+  "view": "fly 1.04 38.83 4.31 -14.37 35.28 1.90 44",
+  "edge": 0.088
+ },
+ {
+  "kind": "cliff",
+  "mesh": "real/sanjacinto-8.vmsh",
+  "view": "fly -4.86 26.81 42.37 -19.15 26.32 35.19 44",
+  "edge": 0.092
+ },
+ {
+  "kind": "cliff",
+  "mesh": "real/sanjacinto-8.vmsh",
+  "view": "fly 34.04 -17.89 -35.93 18.45 -21.48 -36.48 44",
+  "edge": 0.097
+ },
+ {
+  "kind": "cliff",
+  "mesh": "real/sanjacinto-8.vmsh",
+  "view": "fly 38.34 -37.00 -30.00 23.42 -40.74 -34.40 44",
+  "edge": 0.092
+ },
+ {
+  "kind": "cliff",
+  "mesh": "real/obergurgl.vmsh",
+  "view": "fly -6.50 24.41 -11.60 -8.79 28.08 -27.01 44",
+  "edge": 0.089
+ },
+ {
+  "kind": "cliff",
+  "mesh": "real/obergurgl.vmsh",
+  "view": "fly -7.37 2.04 -0.59 -14.08 4.31 -14.94 44",
+  "edge": 0.087
+ },
+ {
+  "kind": "cliff",
+  "mesh": "real/obergurgl.vmsh",
+  "view": "fly 34.58 -6.61 -0.11 28.41 -3.59 -14.56 44",
+  "edge": 0.09
+ },
+ {
+  "kind": "cliff",
+  "mesh": "real/obergurgl.vmsh",
+  "view": "fly 28.88 6.11 1.25 24.28 5.82 -14.07 44",
+  "edge": 0.092
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/alhama.vmsh",
+  "view": "fly 24.08 58.67 35.75 17.41 59.44 40.18 44",
+  "steep": 0.85,
+  "level": 0.06,
+  "full": 1.0,
+  "whole": true,
+  "edge": 0.304
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/aragon.vmsh",
+  "view": "fly 13.54 22.16 1.74 5.62 22.34 0.58 44",
+  "steep": 0.94,
+  "level": 0.02,
+  "full": 0.991,
+  "whole": true,
+  "edge": 0.079
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/aragon.vmsh",
+  "view": "fly -12.71 14.90 -1.84 -5.32 15.91 1.23 44",
+  "steep": 1.0,
+  "level": 0.0,
+  "full": 1.0,
+  "whole": true,
+  "edge": 0.089
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/aragon.vmsh",
+  "view": "fly 10.48 23.42 -12.94 5.04 21.97 -7.08 44",
+  "steep": 1.0,
+  "level": 0.0,
+  "full": 1.0,
+  "whole": true,
+  "edge": 0.096
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/aragon.vmsh",
+  "view": "fly 9.16 5.12 26.67 8.90 5.11 18.67 44",
+  "steep": 0.99,
+  "level": 0.0,
+  "full": 1.0,
+  "whole": true,
+  "edge": 0.101
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/aragon.vmsh",
+  "view": "fly -4.67 9.49 -25.52 -3.90 8.61 -17.55 44",
+  "steep": 0.94,
+  "level": 0.0,
+  "full": 1.0,
+  "whole": true,
+  "edge": 0.092
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/aragon.vmsh",
+  "view": "fly 0.19 6.01 -23.86 3.73 6.58 -16.69 44",
+  "steep": 0.93,
+  "level": 0.03,
+  "full": 1.0,
+  "whole": true,
+  "edge": 0.101
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/aragon.vmsh",
+  "view": "fly 23.28 9.78 -0.75 15.47 8.97 -2.47 44",
+  "steep": 0.84,
+  "level": 0.04,
+  "full": 0.991,
+  "whole": true,
+  "edge": 0.091
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/aragon.vmsh",
+  "view": "fly -22.25 8.59 -7.55 -14.56 9.60 -5.37 44",
+  "steep": 0.96,
+  "level": 0.02,
+  "full": 1.0,
+  "whole": true,
+  "edge": 0.084
+ },
+ {
+  "kind": "top",
+  "mesh": "real/alhama.vmsh",
+  "view": "fly 1.75 92.58 82.43 -4.64 92.22 73.47 44",
+  "steep": 0.47,
+  "level": 0.01,
+  "full": 0.491,
+  "whole": true,
+  "edge": 0.057
+ },
+ {
+  "kind": "top",
+  "mesh": "real/aragon.vmsh",
+  "view": "fly -21.70 8.62 -26.31 -13.79 10.64 -18.67 44",
+  "steep": 0.81,
+  "level": 0.01,
+  "full": 0.833,
+  "whole": true,
+  "edge": 0.089
+ },
+ {
+  "kind": "top",
+  "mesh": "real/aragon.vmsh",
+  "view": "fly -12.96 22.54 -9.07 -4.98 23.91 -1.51 44",
+  "steep": 0.63,
+  "level": 0.0,
+  "full": 0.657,
+  "whole": true,
+  "edge": 0.089
+ },
+ {
+  "kind": "top",
+  "mesh": "real/aragon.vmsh",
+  "view": "fly -11.64 25.91 -13.69 -1.62 25.16 -9.16 44",
+  "steep": 0.46,
+  "level": 0.02,
+  "full": 0.491,
+  "whole": true,
+  "edge": 0.097
+ },
+ {
+  "kind": "top",
+  "mesh": "real/aragon.vmsh",
+  "view": "fly 15.05 23.96 9.59 5.19 23.74 4.71 44",
+  "steep": 0.54,
+  "level": 0.0,
+  "full": 0.556,
+  "whole": true,
+  "edge": 0.089
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/burg-dill.vmsh",
+  "view": "fly -4.33 17.48 -20.21 -2.96 18.52 -12.33 44",
+  "steep": 0.97,
+  "level": 0.0,
+  "full": 1.0,
+  "whole": true,
+  "edge": 0.123
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/burg-dill.vmsh",
+  "view": "fly 1.94 19.62 -20.57 2.83 18.20 -12.62 44",
+  "steep": 0.95,
+  "level": 0.03,
+  "full": 1.0,
+  "whole": true,
+  "edge": 0.128
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/burg-dill.vmsh",
+  "view": "fly -18.29 23.73 -1.51 -10.71 23.85 -4.07 44",
+  "steep": 0.99,
+  "level": 0.0,
+  "full": 1.0,
+  "whole": true,
+  "edge": 0.135
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/burg-dill.vmsh",
+  "view": "fly 4.78 18.15 7.51 3.71 19.31 -0.42 44",
+  "steep": 0.94,
+  "level": 0.0,
+  "full": 1.0,
+  "whole": true,
+  "edge": 0.122
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/burg-dill.vmsh",
+  "view": "fly -18.28 19.49 -8.91 -10.88 18.15 -5.87 44",
+  "steep": 0.81,
+  "level": 0.12,
+  "full": 0.991,
+  "whole": true,
+  "edge": 0.126
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/burg-dill.vmsh",
+  "view": "fly -16.48 17.54 5.36 -10.12 18.46 0.51 44",
+  "steep": 0.93,
+  "level": 0.05,
+  "full": 1.0,
+  "whole": true,
+  "edge": 0.128
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly 16.60 16.47 22.85 15.77 17.57 14.89 44",
+  "steep": 0.9,
+  "level": 0.01,
+  "full": 1.0,
+  "whole": true,
+  "edge": 0.046
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly -18.40 21.66 -11.37 -10.44 21.54 -12.16 44",
+  "steep": 1.0,
+  "level": 0.0,
+  "full": 1.0,
+  "whole": true,
+  "edge": 0.051
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly 31.53 18.26 -13.32 27.37 17.28 -6.49 44",
+  "steep": 0.9,
+  "level": 0.02,
+  "full": 1.0,
+  "whole": true,
+  "edge": 0.047
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly 20.61 19.85 22.68 20.35 19.60 14.68 44",
+  "steep": 0.95,
+  "level": 0.0,
+  "full": 1.0,
+  "whole": true,
+  "edge": 0.052
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly 10.47 18.07 22.91 10.58 16.62 14.92 44",
+  "steep": 0.84,
+  "level": 0.0,
+  "full": 1.0,
+  "whole": true,
+  "edge": 0.044
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly 4.79 15.36 -22.61 1.47 14.76 -15.33 44",
+  "steep": 0.97,
+  "level": 0.0,
+  "full": 1.0,
+  "whole": true,
+  "edge": 0.047
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-pasture.vmsh",
+  "view": "fly 16.51 1.78 19.03 18.65 0.20 17.39 44",
+  "steep": 0.0,
+  "level": 1.0,
+  "full": 1.0,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-pasture.vmsh",
+  "view": "fly 9.02 1.60 17.71 6.32 -0.12 17.57 44",
+  "steep": 0.0,
+  "level": 1.0,
+  "full": 1.0,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-pasture.vmsh",
+  "view": "fly 19.87 1.33 0.63 21.10 -0.18 3.04 44",
+  "steep": 0.0,
+  "level": 0.99,
+  "full": 1.0,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-pasture.vmsh",
+  "view": "fly 9.62 1.72 22.05 11.95 0.16 23.41 44",
+  "steep": 0.0,
+  "level": 0.98,
+  "full": 1.0,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-rough.vmsh",
+  "view": "fly 26.03 1.70 18.47 23.69 0.04 17.12 44",
+  "steep": 0.0,
+  "level": 0.99,
+  "full": 1.0,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-rough.vmsh",
+  "view": "fly 16.09 1.52 18.94 18.23 -0.11 17.30 44",
+  "steep": 0.0,
+  "level": 1.0,
+  "full": 1.0,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-rough.vmsh",
+  "view": "fly 12.65 1.46 16.70 10.06 -0.29 15.94 44",
+  "steep": 0.03,
+  "level": 0.95,
+  "full": 1.0,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-rough.vmsh",
+  "view": "fly 3.17 1.14 1.55 5.50 -0.41 2.92 44",
+  "steep": 0.0,
+  "level": 1.0,
+  "full": 1.0,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-uncut.vmsh",
+  "view": "fly 26.52 1.89 20.01 23.93 0.21 19.25 44",
+  "steep": 0.0,
+  "level": 1.0,
+  "full": 1.0,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-uncut.vmsh",
+  "view": "fly 17.32 2.03 15.75 18.55 0.09 18.16 44",
+  "steep": 0.0,
+  "level": 1.0,
+  "full": 1.0,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-uncut.vmsh",
+  "view": "fly 3.97 0.74 2.58 6.52 -0.79 3.46 44",
+  "steep": 0.0,
+  "level": 0.98,
+  "full": 1.0,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-uncut.vmsh",
+  "view": "fly 2.54 1.69 21.66 4.87 0.07 23.02 44",
+  "steep": 0.0,
+  "level": 1.0,
+  "full": 1.0,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-lane.vmsh",
+  "view": "fly 14.27 1.86 18.80 11.93 0.39 17.45 44",
+  "steep": 0.0,
+  "level": 1.0,
+  "full": 1.0,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-lane.vmsh",
+  "view": "fly 16.36 1.86 19.44 17.59 0.21 21.85 44",
+  "steep": 0.0,
+  "level": 1.0,
+  "full": 1.0,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-lane.vmsh",
+  "view": "fly 18.94 1.86 22.38 21.49 0.27 23.26 44",
+  "steep": 0.0,
+  "level": 1.0,
+  "full": 1.0,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-lane.vmsh",
+  "view": "fly 1.73 1.91 1.23 4.06 0.24 2.59 44",
+  "steep": 0.0,
+  "level": 1.0,
+  "full": 1.0,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-lane2.vmsh",
+  "view": "fly 23.99 1.76 18.44 21.65 0.20 17.09 44",
+  "steep": 0.0,
+  "level": 1.0,
+  "full": 1.0,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-lane2.vmsh",
+  "view": "fly 1.66 2.18 19.29 2.89 0.43 21.70 44",
+  "steep": 0.0,
+  "level": 0.94,
+  "full": 1.0,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-lane2.vmsh",
+  "view": "fly 18.79 1.82 22.35 21.34 0.18 23.23 44",
+  "steep": 0.0,
+  "level": 0.94,
+  "full": 1.0,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-lane2.vmsh",
+  "view": "fly 10.22 1.99 1.02 12.55 0.35 2.38 44",
+  "steep": 0.0,
+  "level": 1.0,
+  "full": 1.0,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly -24.59 12.92 -13.85 -26.77 11.31 -15.44 44",
+  "steep": 0.0,
+  "level": 1.0,
+  "full": 1.0,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly -26.26 13.07 -8.24 -28.60 11.50 -9.58 44",
+  "steep": 0.0,
+  "level": 1.0,
+  "full": 1.0,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly 12.70 11.79 -19.36 15.02 10.18 -18.00 44",
+  "steep": 0.0,
+  "level": 1.0,
+  "full": 1.0,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly -50.43 12.77 -17.06 -49.32 11.16 -19.52 44",
+  "steep": 0.0,
+  "level": 0.99,
+  "full": 1.0,
+  "edge": 0.05
+ },
+ {
+  "kind": "foot",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly -15.97 12.98 -6.08 -10.39 12.38 -2.74 44",
+  "whole": true,
+  "edge": 0.048
+ },
+ {
+  "kind": "foot",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly 19.78 11.76 -19.40 20.99 11.04 -13.01 44",
+  "whole": true,
+  "edge": 0.044
+ },
+ {
+  "kind": "foot",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly 0.25 11.83 -22.82 -0.34 11.39 -16.35 44",
+  "whole": true,
+  "edge": 0.044
+ },
+ {
+  "kind": "foot",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly -27.67 13.29 -3.10 -32.95 12.63 0.69 44",
+  "whole": true,
+  "edge": 0.045
+ },
+ {
+  "kind": "foot",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly 23.65 19.34 6.97 21.69 18.24 13.17 44",
+  "whole": true,
+  "edge": 0.051
+ },
+ {
+  "kind": "foot",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly 12.94 11.73 -21.62 13.83 10.97 -15.18 44",
+  "whole": true,
+  "edge": 0.044
+ },
+ {
+  "kind": "foot",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly 15.63 13.09 22.18 13.84 12.29 15.93 44",
+  "whole": true,
+  "edge": 0.046
+ },
+ {
+  "kind": "foot",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly 31.24 12.76 20.83 31.79 12.26 14.35 44",
+  "whole": true,
+  "edge": 0.045
+ },
+ {
+  "kind": "foot",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly 30.19 19.96 2.28 36.54 18.79 0.93 44",
+  "whole": true,
+  "edge": 0.049
+ },
+ {
+  "kind": "foot",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly 18.55 13.01 21.85 19.95 12.16 15.50 44",
+  "whole": true,
+  "edge": 0.045
+ },
+ {
+  "kind": "foot",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly 27.69 11.89 -14.52 24.56 11.22 -8.83 44",
+  "whole": true,
+  "edge": 0.045
+ },
+ {
+  "kind": "foot",
+  "mesh": "real/pusty-gate.vmsh",
+  "view": "fly 11.57 5.19 6.74 6.39 3.70 2.81 44",
+  "whole": true,
+  "edge": 0.061
+ },
+ {
+  "kind": "foot",
+  "mesh": "real/pusty-gate.vmsh",
+  "view": "fly -8.52 5.10 -7.66 -3.68 4.74 -3.32 44",
+  "whole": true,
+  "edge": 0.063
+ },
+ {
+  "kind": "foot",
+  "mesh": "real/pusty-gate.vmsh",
+  "view": "fly -6.04 4.66 -9.47 -7.58 5.73 -3.16 44",
+  "whole": true,
+  "edge": 0.065
+ },
+ {
+  "kind": "foot",
+  "mesh": "real/pusty-gate.vmsh",
+  "view": "fly -7.20 4.26 -8.72 -5.53 5.53 -2.44 44",
+  "whole": true,
+  "edge": 0.064
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-dip.vmsh",
+  "view": "fly 18.32 0.21 10.86 18.62 -1.64 8.18 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-dip.vmsh",
+  "view": "fly 27.94 -0.08 3.71 25.34 -1.80 4.43 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-dip.vmsh",
+  "view": "fly 12.67 0.56 17.78 13.75 -0.91 20.26 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-dip.vmsh",
+  "view": "fly 19.90 1.00 22.88 17.71 -0.73 21.31 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-dip.vmsh",
+  "view": "fly 24.78 0.04 7.22 22.10 -1.70 6.89 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-dip.vmsh",
+  "view": "fly 9.28 0.70 20.34 10.55 -0.81 22.73 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-lane.vmsh",
+  "view": "fly 15.36 1.86 24.04 13.30 0.19 22.30 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-lane.vmsh",
+  "view": "fly 23.78 1.94 17.94 24.07 0.29 20.62 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-lane.vmsh",
+  "view": "fly 19.40 2.18 10.73 22.10 0.47 10.58 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-lane.vmsh",
+  "view": "fly 3.90 1.81 15.86 4.58 0.33 18.47 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-lane.vmsh",
+  "view": "fly 10.47 2.09 16.38 9.97 0.32 19.03 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-lane.vmsh",
+  "view": "fly 3.45 1.96 22.75 6.07 0.14 22.09 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-lane2.vmsh",
+  "view": "fly 5.75 2.02 3.12 4.03 0.36 5.20 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-lane2.vmsh",
+  "view": "fly 25.21 1.76 21.63 24.05 0.15 19.19 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-lane2.vmsh",
+  "view": "fly 9.05 1.98 9.32 10.36 0.31 11.68 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-lane2.vmsh",
+  "view": "fly 9.15 2.00 10.48 11.02 0.32 8.53 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-lane2.vmsh",
+  "view": "fly 23.26 2.03 6.10 21.29 0.36 4.25 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-lane2.vmsh",
+  "view": "fly 20.62 1.95 10.07 18.23 0.35 11.33 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-mid.vmsh",
+  "view": "fly 2.96 1.78 12.83 2.81 0.08 10.13 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-mid.vmsh",
+  "view": "fly 21.69 2.00 16.46 21.80 0.30 13.76 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-mid.vmsh",
+  "view": "fly 17.08 1.94 15.94 19.76 0.37 16.28 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-mid.vmsh",
+  "view": "fly 7.66 2.08 27.86 10.25 0.36 27.11 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-mid.vmsh",
+  "view": "fly 8.28 2.02 24.74 8.62 0.30 22.06 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-mid.vmsh",
+  "view": "fly 21.02 1.90 9.15 18.58 0.24 7.99 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-north.vmsh",
+  "view": "fly 17.88 0.03 12.68 18.92 -1.35 15.17 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-north.vmsh",
+  "view": "fly 18.80 -0.83 1.49 20.15 -2.23 3.83 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-north.vmsh",
+  "view": "fly 11.08 -0.60 6.92 8.99 -2.47 5.21 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-north.vmsh",
+  "view": "fly 24.97 1.19 27.75 25.73 -0.61 25.16 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-north.vmsh",
+  "view": "fly 24.08 0.82 21.63 23.00 -1.06 19.16 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-north.vmsh",
+  "view": "fly 22.91 -0.06 8.63 20.26 -1.89 8.11 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-pasture.vmsh",
+  "view": "fly 12.82 1.39 3.05 10.13 -0.38 2.78 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-pasture.vmsh",
+  "view": "fly 10.98 1.58 12.12 13.06 -0.06 10.39 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-pasture.vmsh",
+  "view": "fly 16.55 1.71 12.23 19.18 0.12 12.85 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-pasture.vmsh",
+  "view": "fly 8.16 1.74 26.95 10.75 0.14 26.20 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-pasture.vmsh",
+  "view": "fly 12.59 1.64 13.22 13.60 0.07 15.73 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-pasture.vmsh",
+  "view": "fly 19.22 1.82 15.82 21.92 0.20 15.80 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-rough.vmsh",
+  "view": "fly 26.40 1.74 6.35 23.77 -0.02 5.74 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-rough.vmsh",
+  "view": "fly 16.23 1.57 23.93 15.70 0.02 21.28 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-rough.vmsh",
+  "view": "fly 7.02 1.32 2.41 8.86 -0.32 4.39 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-rough.vmsh",
+  "view": "fly 20.43 1.59 0.85 18.34 -0.15 2.56 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-rough.vmsh",
+  "view": "fly 28.33 1.80 9.68 25.66 0.08 9.25 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-rough.vmsh",
+  "view": "fly 12.77 1.42 8.10 13.85 -0.22 10.58 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-uncut.vmsh",
+  "view": "fly 21.65 1.80 17.77 24.11 0.22 18.89 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-uncut.vmsh",
+  "view": "fly 21.09 1.59 6.94 21.97 0.21 9.49 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-uncut.vmsh",
+  "view": "fly 4.61 1.02 6.34 4.69 -0.49 9.04 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-uncut.vmsh",
+  "view": "fly 13.60 1.92 17.62 11.98 0.11 19.78 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-uncut.vmsh",
+  "view": "fly 19.60 1.82 19.99 18.23 0.06 17.66 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-uncut.vmsh",
+  "view": "fly 19.06 1.82 21.39 21.76 0.20 21.25 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-west.vmsh",
+  "view": "fly 16.14 0.91 4.66 13.70 -0.76 5.81 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-west.vmsh",
+  "view": "fly 16.12 1.39 26.85 15.62 -0.28 24.20 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-west.vmsh",
+  "view": "fly 23.28 1.55 22.09 21.79 -0.14 24.34 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-west.vmsh",
+  "view": "fly 17.17 1.07 12.96 17.68 -0.50 15.61 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-west.vmsh",
+  "view": "fly 27.97 1.41 8.08 26.20 -0.32 6.04 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/tubbon-west.vmsh",
+  "view": "fly 23.10 1.32 13.00 24.76 -0.33 10.87 44",
+  "whole": true,
+  "edge": 0.05
+ },
+ {
+  "kind": "foot",
+  "mesh": "real/sundre-foot-0.vmsh",
+  "view": "fly -8.390 1.078 8.800 -3.490 0.556 11.690 44",
+  "full": 0.914,
+  "whole": true,
+  "edge": 0.03
+ },
+ {
+  "kind": "foot",
+  "mesh": "real/sundre-foot-1.vmsh",
+  "view": "fly -9.070 1.420 12.330 -3.520 0.431 13.570 44",
+  "full": 0.914,
+  "whole": true,
+  "edge": 0.03
+ },
+ {
+  "kind": "foot",
+  "mesh": "real/sundre-foot-2.vmsh",
+  "view": "fly -7.200 1.081 19.220 -2.040 0.321 16.750 44",
+  "full": 0.908,
+  "whole": true,
+  "edge": 0.03
+ },
+ {
+  "kind": "foot",
+  "mesh": "real/sundre-foot-4.vmsh",
+  "view": "fly -4.850 0.293 22.030 -1.750 0.208 17.050 44",
+  "full": 0.942,
+  "whole": true,
+  "edge": 0.03
+ },
+ {
+  "kind": "foot",
+  "mesh": "real/sundre-foot-5.vmsh",
+  "view": "fly -8.770 1.473 13.320 -3.520 0.556 11.900 44",
+  "full": 0.93,
+  "whole": true,
+  "edge": 0.03
+ },
+ {
+  "kind": "foot",
+  "mesh": "real/sundre-foot-6.vmsh",
+  "view": "fly -9.610 1.554 17.110 -2.560 0.358 16.090 44",
+  "full": 0.866,
+  "whole": true,
+  "edge": 0.03
+ },
+ {
+  "kind": "path",
+  "mesh": "real/path-a.vmsh",
+  "view": "fly 3.00 5.43 8.50 5.66 3.92 8.94 44",
+  "whole": true,
+  "edge": 0.04
+ },
+ {
+  "kind": "path",
+  "mesh": "real/path-a.vmsh",
+  "view": "fly 17.00 5.84 11.00 14.34 4.14 10.56 44",
+  "whole": true,
+  "edge": 0.04
+ },
+ {
+  "kind": "path",
+  "mesh": "real/path-b.vmsh",
+  "view": "fly 11.50 5.20 11.50 14.16 3.57 11.98 44",
+  "whole": true,
+  "edge": 0.04
+ },
+ {
+  "kind": "path",
+  "mesh": "real/path-c.vmsh",
+  "view": "fly 3.00 4.34 8.00 5.70 2.65 7.91 44",
+  "whole": true,
+  "edge": 0.04
+ },
+ {
+  "kind": "path",
+  "mesh": "real/path-c.vmsh",
+  "view": "fly 16.00 4.20 8.00 13.30 2.64 8.00 44",
+  "whole": true,
+  "edge": 0.04
+ },
+ {
+  "kind": "path",
+  "mesh": "real/path-e.vmsh",
+  "view": "fly 8.00 5.87 12.50 10.41 4.27 11.29 44",
+  "whole": true,
+  "edge": 0.04
+ },
+ {
+  "kind": "path",
+  "mesh": "real/path-e.vmsh",
+  "view": "fly 15.00 6.00 8.50 12.59 4.33 9.71 44",
+  "whole": true,
+  "edge": 0.04
+ },
+ {
+  "kind": "path",
+  "mesh": "real/path-f.vmsh",
+  "view": "fly 8.00 4.77 15.50 10.45 2.91 14.37 44",
+  "whole": true,
+  "edge": 0.04
+ },
+ {
+  "kind": "path",
+  "mesh": "real/path-g.vmsh",
+  "view": "fly 9.80 5.03 17.00 9.71 3.27 14.30 44",
+  "whole": true,
+  "edge": 0.04
+ },
+ {
+  "kind": "path",
+  "mesh": "real/path-c.vmsh",
+  "view": "fly 17.50 4.48 11.00 15.59 2.66 9.09 44",
+  "whole": true,
+  "edge": 0.04
+ }
+]

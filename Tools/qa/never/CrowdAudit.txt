@@ -1,0 +1,43 @@
+
+extension Crowd {
+    func audit() -> [String: Int] {
+        var out: [String: Int] = [:]
+        let n = soldiers.count
+        for m in 0..<n {
+            let slot = Int(order[m]), b = bodies + slot
+            guard b.pointee.alive else { continue }
+            let t = troops + Int(b.pointee.company)
+            guard t.pointee.attacker, !b.pointee.climbing, b.pointee.layer < 0 else { continue }
+            var closest: Float = 9, open = 0, full = 0, high = 0, blocked = 0, tooFar = 0
+            let reach: Float = b.pointee.role == 1 ? 1.9 : 1.7 + 2.9 * b.pointee.bold, most = Int(Crowd.swarm[t.pointee.people])
+            for q in 0..<n {
+                let j = Int(order[q]), o = bodies + j
+                guard o.pointee.alive, !troops[Int(o.pointee.company)].attacker else { continue }
+                let dx = o.pointee.x - b.pointee.x, dz = o.pointee.z - b.pointee.z, d = (dx * dx + dz * dz).squareRoot()
+                guard d < 2.6 else { continue }
+                closest = min(closest, d)
+                if o.pointee.climbing || abs(o.pointee.y - b.pointee.y) > 1.2 { high += 1 } else if d > reach { tooFar += 1 } else if Int(o.pointee.foes) >= most, d > 1.4 { full += 1 } else if clear(b.pointee.x, b.pointee.z, o.pointee.x, o.pointee.z, t.pointee.side, t.pointee.inside) < 1 { blocked += 1 } else { open += 1 }
+            }
+            guard closest < 2.6 else { continue }
+            let foe = Int(b.pointee.opp)
+            let fighting = b.pointee.mode == .contact || (t.pointee.near && t.pointee.foeD < 12 && b.pointee.mode != .rout)
+            var why: String
+            if foe >= 0, b.pointee.mood != .help {
+                let dx = bodies[foe].x - b.pointee.x, dz = bodies[foe].z - b.pointee.z, d = (dx * dx + dz * dz).squareRoot()
+                why = d < 2.6 ? ((4...9).contains(b.pointee.action) ? "FIGHTING" : "has a foe, stance \(Action(rawValue: b.pointee.action).map { "\($0)" } ?? "?")") : "has a foe farther than 2.6 m"
+            } else if b.pointee.mode == .rout { why = "routed" }
+            else if b.pointee.mood == .rest { why = "resting, out of breath" }
+            else if b.pointee.mood == .hurt { why = "hurt" }
+            else if b.pointee.role > 1 { why = "standard or drum" }
+            else if !fighting { why = "company not in contact, mode \(b.pointee.mode) near \(t.pointee.near) foeD \(Int(t.pointee.foeD))" }
+            else if open > 0 { why = "free foe, not chosen yet" }
+            else if full > 0 { why = "foes all taken (swarm)" }
+            else if blocked > 0 { why = "line blocked" }
+            else if tooFar > 0 { why = "foe beyond this man's reach" }
+            else { why = "foe too high or climbing" }
+            out[why, default: 0] += 1
+            if why != "FIGHTING" { out["idle of company \(b.pointee.company)", default: 0] += 1 }
+        }
+        return out
+    }
+}

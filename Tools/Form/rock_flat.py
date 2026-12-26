@@ -1,0 +1,8 @@
+import sys, os, numpy as np
+from scipy.sparse import coo_matrix
+from scipy.sparse.csgraph import connected_components
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import crag_ways as W
+for f in sys.argv[1:]:
+    P, F, K = W.read(f); c = P[F].mean(1); N = np.cross(P[F[:, 1]] - P[F[:, 0]], P[F[:, 2]] - P[F[:, 0]]); A = np.linalg.norm(N, axis=1); N = N / (A[:, None] + 1e-15); A = A / 2; k = (K == 1) & (c[:, 0] > -28) & (c[:, 0] < .9) & (c[:, 1] > 5.6) & (c[:, 1] < 9.6) & (c[:, 2] > -2.6) & (c[:, 2] < 11) & (N[:, 2] + .3 * N[:, 1] > .1) & (A > 1e-7); F, N, A, c = F[k], N[k], A[k], c[k]; u = np.random.default_rng(1); m = np.minimum(400, 1 + (A / .002).astype(int)); t = np.repeat(np.arange(len(F)), m); r = u.dirichlet((1, 1, 1), len(t)); q = (P[F[t]] * r[:, :, None]).sum(1); g = np.round((q[:, 0] + 30) / .1).astype(int) * 1000 + np.round(q[:, 1] / .1).astype(int); top = np.full(g.max() + 1, -99.0); np.maximum.at(top, g, q[:, 2]); see = np.bincount(t, q[:, 2] > top[g] - .35) / m; k = see > .5; F, N, A, c = F[k], N[k], A[k], c[k]; n = len(F); E = np.sort(np.r_[F[:, [0, 1]], F[:, [1, 2]], F[:, [2, 0]]], 1); t = np.tile(np.arange(n), 3); o = np.lexsort((E[:, 1], E[:, 0])); E, t = E[o], t[o]; q = np.where((E[1:] == E[:-1]).all(1))[0]; a, b = t[q], t[q + 1]; g = (N[a] * N[b]).sum(1) > np.cos(np.radians(4)); lab = connected_components(coo_matrix((np.ones(g.sum()), (a[g], b[g])), (n, n)))[1]; S = np.bincount(lab, A); big = S > .09; j = np.argmax(S)
+    print(os.path.basename(os.path.dirname(f)), "seen from the front %.0f m2; in clean patches over 0.3 x 0.3 m: %.0f%%, over 0.5 m2: %.0f%%; largest %.2f m2 at" % (A.sum(), 100 * S[big].sum() / A.sum(), 100 * S[S > .5].sum() / A.sum(), S[j]), np.round(c[lab == j].mean(0), 1))

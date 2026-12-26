@@ -1,0 +1,569 @@
+[
+ {
+  "kind": "wall",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly 13.19 22.89 5.50 12.03 24.04 13.41 44",
+  "whole": false
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly -18.41 16.42 -0.11 -10.41 15.82 -0.13 44",
+  "whole": false
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly 31.50 14.27 -14.06 27.61 14.40 -7.08 44",
+  "whole": false
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly -17.55 21.10 6.04 -9.94 21.95 3.58 44",
+  "whole": true
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly -17.61 30.08 5.72 -9.82 29.67 7.52 44",
+  "whole": false
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/pusty-gate.vmsh",
+  "view": "fly 7.94 7.79 -1.54 0.16 7.62 0.32 44",
+  "whole": false
+ },
+ {
+  "kind": "foot",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly -0.81 11.65 -27.26 -6.36 10.89 -23.88 44",
+  "whole": true
+ },
+ {
+  "kind": "foot",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly 22.35 11.85 -18.89 18.24 11.01 -13.85 44",
+  "whole": true
+ },
+ {
+  "kind": "foot",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly -28.64 13.15 -6.84 -34.92 12.48 -5.18 44",
+  "whole": false
+ },
+ {
+  "kind": "foot",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly -16.55 13.15 0.81 -10.34 12.49 2.73 44",
+  "whole": false
+ },
+ {
+  "kind": "foot",
+  "mesh": "real/pusty-gate.vmsh",
+  "view": "fly -6.23 4.64 -9.60 -8.54 5.70 -3.53 44",
+  "whole": false
+ },
+ {
+  "kind": "foot",
+  "mesh": "real/pusty-gate.vmsh",
+  "view": "fly 11.97 3.96 3.62 5.56 4.45 4.74 44",
+  "whole": false
+ },
+ {
+  "kind": "foot",
+  "mesh": "real/pusty-gate.vmsh",
+  "view": "fly -6.55 7.24 6.06 -5.56 6.19 -0.36 44",
+  "whole": false
+ },
+ {
+  "kind": "top",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly 33.61 26.10 13.44 28.98 27.49 3.46 44",
+  "whole": false
+ },
+ {
+  "kind": "top",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly 24.28 26.56 4.82 24.93 27.44 -6.16 44",
+  "whole": false
+ },
+ {
+  "kind": "top",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly -21.06 31.69 -5.24 -10.23 33.84 -3.31 44",
+  "whole": false
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly 51.99 11.96 8.23 47.62 10.45 9.65 44"
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly -31.33 13.14 -15.33 -29.79 11.48 -11.00 44"
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly -18.08 13.17 -22.73 -17.38 10.65 -18.18 44"
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/burg-dill.vmsh",
+  "view": "fly -4.09 16.42 -20.30 -3.67 16.45 -12.31 44",
+  "whole": true
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/burg-dill.vmsh",
+  "view": "fly -7.51 22.21 -19.69 -4.76 22.02 -12.18 44",
+  "whole": false
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/burg-dill.vmsh",
+  "view": "fly -9.48 21.83 7.26 -5.57 21.86 0.28 44",
+  "whole": false
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/aragon.vmsh",
+  "view": "fly -13.07 10.60 -1.23 -5.36 12.03 0.90 44",
+  "whole": true
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/aragon.vmsh",
+  "view": "fly -22.47 5.83 -2.05 -14.76 6.86 0.08 44",
+  "whole": true
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/aragon.vmsh",
+  "view": "fly 22.77 3.45 -7.33 15.48 4.64 -4.03 44",
+  "whole": true
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/aragon.vmsh",
+  "view": "fly 12.49 6.83 -23.49 13.11 6.31 -15.52 44",
+  "whole": true
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/aragon.vmsh",
+  "view": "fly 11.67 20.25 -11.45 4.66 18.80 -7.59 44",
+  "whole": true
+ },
+ {
+  "kind": "foot",
+  "mesh": "real/burg-dill.vmsh",
+  "view": "fly 18.07 11.46 19.34 13.08 11.13 15.18 44",
+  "whole": true
+ },
+ {
+  "kind": "foot",
+  "mesh": "real/burg-dill.vmsh",
+  "view": "fly 20.41 11.41 16.95 21.00 10.93 10.47 44",
+  "whole": false
+ },
+ {
+  "kind": "foot",
+  "mesh": "real/burg-dill.vmsh",
+  "view": "fly -17.32 18.15 -4.77 -10.86 16.43 -5.46 44",
+  "whole": false
+ },
+ {
+  "kind": "foot",
+  "mesh": "real/aragon.vmsh",
+  "view": "fly -10.53 7.79 11.93 -7.15 7.08 17.49 44",
+  "whole": true
+ },
+ {
+  "kind": "top",
+  "mesh": "real/burg-dill.vmsh",
+  "view": "fly 0.99 26.24 -3.23 -6.95 26.15 -10.84 44",
+  "whole": false
+ },
+ {
+  "kind": "top",
+  "mesh": "real/burg-dill.vmsh",
+  "view": "fly -26.25 14.09 29.12 -18.84 14.32 20.99 44",
+  "whole": false
+ },
+ {
+  "kind": "top",
+  "mesh": "real/burg-dill.vmsh",
+  "view": "fly -2.13 27.24 -12.08 -0.52 28.54 -1.19 44",
+  "whole": false
+ },
+ {
+  "kind": "top",
+  "mesh": "real/aragon.vmsh",
+  "view": "fly -9.90 9.11 30.58 -10.29 9.75 19.59 44",
+  "whole": true
+ },
+ {
+  "kind": "top",
+  "mesh": "real/aragon.vmsh",
+  "view": "fly -7.68 11.65 -28.78 -11.59 11.53 -18.50 44",
+  "whole": true
+ },
+ {
+  "kind": "top",
+  "mesh": "real/aragon.vmsh",
+  "view": "fly 16.48 24.29 2.55 5.59 24.88 1.00 44",
+  "whole": true
+ },
+ {
+  "kind": "top",
+  "mesh": "real/aragon.vmsh",
+  "view": "fly -4.15 11.38 -28.64 -5.35 10.96 -17.70 44",
+  "whole": true
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/burg-dill.vmsh",
+  "view": "fly -17.89 16.74 1.73 -18.38 13.91 6.30 44"
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/burg-dill.vmsh",
+  "view": "fly 22.46 18.56 -3.94 17.91 16.44 -4.62 44"
+ },
+ {
+  "kind": "ground",
+  "mesh": "real/burg-dill.vmsh",
+  "view": "fly -23.28 8.88 -22.77 -23.46 6.79 -18.17 44"
+ },
+ {
+  "kind": "cliff",
+  "mesh": "real/sanjacinto-13.vmsh",
+  "view": "fly 0.56 3.23 32.39 -8.31 6.25 19.42 44"
+ },
+ {
+  "kind": "cliff",
+  "mesh": "real/sanjacinto-13.vmsh",
+  "view": "fly 21.01 27.09 -4.41 5.61 23.54 -6.92 44"
+ },
+ {
+  "kind": "cliff",
+  "mesh": "real/sanjacinto-13.vmsh",
+  "view": "fly 28.34 -42.19 20.83 13.52 -43.91 15.06 44"
+ },
+ {
+  "kind": "cliff",
+  "mesh": "real/sanjacinto-13.vmsh",
+  "view": "fly 33.55 -47.35 15.59 19.74 -51.98 8.98 44"
+ },
+ {
+  "kind": "cliff",
+  "mesh": "real/sanjacinto-13.vmsh",
+  "view": "fly 27.70 -28.93 13.37 12.78 -33.57 9.90 44"
+ },
+ {
+  "kind": "cliff",
+  "mesh": "real/sanjacinto-8.vmsh",
+  "view": "fly 9.65 18.82 -6.45 -5.87 14.91 -6.58 44"
+ },
+ {
+  "kind": "cliff",
+  "mesh": "real/sanjacinto-8.vmsh",
+  "view": "fly 22.99 -19.07 -17.42 7.42 -15.41 -17.27 44"
+ },
+ {
+  "kind": "cliff",
+  "mesh": "real/sanjacinto-8.vmsh",
+  "view": "fly 1.04 38.83 4.31 -14.37 35.28 1.90 44"
+ },
+ {
+  "kind": "cliff",
+  "mesh": "real/sanjacinto-8.vmsh",
+  "view": "fly -4.86 26.81 42.37 -19.15 26.32 35.19 44"
+ },
+ {
+  "kind": "cliff",
+  "mesh": "real/sanjacinto-8.vmsh",
+  "view": "fly 34.04 -17.89 -35.93 18.45 -21.48 -36.48 44"
+ },
+ {
+  "kind": "cliff",
+  "mesh": "real/sanjacinto-8.vmsh",
+  "view": "fly 38.34 -37.00 -30.00 23.42 -40.74 -34.40 44"
+ },
+ {
+  "kind": "cliff",
+  "mesh": "real/obergurgl.vmsh",
+  "view": "fly -6.50 24.41 -11.60 -8.79 28.08 -27.01 44"
+ },
+ {
+  "kind": "cliff",
+  "mesh": "real/obergurgl.vmsh",
+  "view": "fly -7.37 2.04 -0.59 -14.08 4.31 -14.94 44"
+ },
+ {
+  "kind": "cliff",
+  "mesh": "real/obergurgl.vmsh",
+  "view": "fly 34.58 -6.61 -0.11 28.41 -3.59 -14.56 44"
+ },
+ {
+  "kind": "cliff",
+  "mesh": "real/obergurgl.vmsh",
+  "view": "fly 28.88 6.11 1.25 24.28 5.82 -14.07 44"
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/alhama.vmsh",
+  "view": "fly 24.08 58.67 35.75 17.41 59.44 40.18 44",
+  "steep": 0.85,
+  "level": 0.06,
+  "full": 1.0,
+  "whole": true
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/aragon.vmsh",
+  "view": "fly 13.54 22.16 1.74 5.62 22.34 0.58 44",
+  "steep": 0.94,
+  "level": 0.02,
+  "full": 0.991,
+  "whole": true
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/aragon.vmsh",
+  "view": "fly -12.71 14.90 -1.84 -5.32 15.91 1.23 44",
+  "steep": 1.0,
+  "level": 0.0,
+  "full": 1.0,
+  "whole": true
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/aragon.vmsh",
+  "view": "fly 10.48 23.42 -12.94 5.04 21.97 -7.08 44",
+  "steep": 1.0,
+  "level": 0.0,
+  "full": 1.0,
+  "whole": true
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/aragon.vmsh",
+  "view": "fly 9.16 5.12 26.67 8.90 5.11 18.67 44",
+  "steep": 0.99,
+  "level": 0.0,
+  "full": 1.0,
+  "whole": true
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/aragon.vmsh",
+  "view": "fly -4.67 9.49 -25.52 -3.90 8.61 -17.55 44",
+  "steep": 0.94,
+  "level": 0.0,
+  "full": 1.0,
+  "whole": true
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/aragon.vmsh",
+  "view": "fly 0.19 6.01 -23.86 3.73 6.58 -16.69 44",
+  "steep": 0.93,
+  "level": 0.03,
+  "full": 1.0,
+  "whole": true
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/aragon.vmsh",
+  "view": "fly 23.28 9.78 -0.75 15.47 8.97 -2.47 44",
+  "steep": 0.84,
+  "level": 0.04,
+  "full": 0.991,
+  "whole": true
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/aragon.vmsh",
+  "view": "fly -22.25 8.59 -7.55 -14.56 9.60 -5.37 44",
+  "steep": 0.96,
+  "level": 0.02,
+  "full": 1.0,
+  "whole": true
+ },
+ {
+  "kind": "foot",
+  "mesh": "real/aragon.vmsh",
+  "view": "fly -9.06 7.76 11.52 -11.06 7.26 17.71 44",
+  "steep": 0.62,
+  "level": 0.35,
+  "full": 1.0,
+  "whole": true
+ },
+ {
+  "kind": "foot",
+  "mesh": "real/aragon.vmsh",
+  "view": "fly 10.34 8.40 -11.08 4.98 7.38 -7.39 44",
+  "steep": 0.69,
+  "level": 0.28,
+  "full": 1.0,
+  "whole": true
+ },
+ {
+  "kind": "top",
+  "mesh": "real/alhama.vmsh",
+  "view": "fly 1.75 92.58 82.43 -4.64 92.22 73.47 44",
+  "steep": 0.47,
+  "level": 0.01,
+  "full": 0.491,
+  "whole": true
+ },
+ {
+  "kind": "top",
+  "mesh": "real/aragon.vmsh",
+  "view": "fly -21.70 8.62 -26.31 -13.79 10.64 -18.67 44",
+  "steep": 0.81,
+  "level": 0.01,
+  "full": 0.833,
+  "whole": true
+ },
+ {
+  "kind": "top",
+  "mesh": "real/aragon.vmsh",
+  "view": "fly -12.96 22.54 -9.07 -4.98 23.91 -1.51 44",
+  "steep": 0.63,
+  "level": 0.0,
+  "full": 0.657,
+  "whole": true
+ },
+ {
+  "kind": "top",
+  "mesh": "real/aragon.vmsh",
+  "view": "fly -11.64 25.91 -13.69 -1.62 25.16 -9.16 44",
+  "steep": 0.46,
+  "level": 0.02,
+  "full": 0.491,
+  "whole": true
+ },
+ {
+  "kind": "top",
+  "mesh": "real/aragon.vmsh",
+  "view": "fly 15.05 23.96 9.59 5.19 23.74 4.71 44",
+  "steep": 0.54,
+  "level": 0.0,
+  "full": 0.556,
+  "whole": true
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/burg-dill.vmsh",
+  "view": "fly -4.33 17.48 -20.21 -2.96 18.52 -12.33 44",
+  "steep": 0.97,
+  "level": 0.0,
+  "full": 1.0,
+  "whole": true
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/burg-dill.vmsh",
+  "view": "fly 1.94 19.62 -20.57 2.83 18.20 -12.62 44",
+  "steep": 0.95,
+  "level": 0.03,
+  "full": 1.0,
+  "whole": true
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/burg-dill.vmsh",
+  "view": "fly -18.29 23.73 -1.51 -10.71 23.85 -4.07 44",
+  "steep": 0.99,
+  "level": 0.0,
+  "full": 1.0,
+  "whole": true
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/burg-dill.vmsh",
+  "view": "fly 4.78 18.15 7.51 3.71 19.31 -0.42 44",
+  "steep": 0.94,
+  "level": 0.0,
+  "full": 1.0,
+  "whole": true
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/burg-dill.vmsh",
+  "view": "fly -18.28 19.49 -8.91 -10.88 18.15 -5.87 44",
+  "steep": 0.81,
+  "level": 0.12,
+  "full": 0.991,
+  "whole": true
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/burg-dill.vmsh",
+  "view": "fly -16.48 17.54 5.36 -10.12 18.46 0.51 44",
+  "steep": 0.93,
+  "level": 0.05,
+  "full": 1.0,
+  "whole": true
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly 16.60 16.47 22.85 15.77 17.57 14.89 44",
+  "steep": 0.9,
+  "level": 0.01,
+  "full": 1.0,
+  "whole": true
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly -18.40 21.66 -11.37 -10.44 21.54 -12.16 44",
+  "steep": 1.0,
+  "level": 0.0,
+  "full": 1.0,
+  "whole": true
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly 31.53 18.26 -13.32 27.37 17.28 -6.49 44",
+  "steep": 0.9,
+  "level": 0.02,
+  "full": 1.0,
+  "whole": true
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly 20.61 19.85 22.68 20.35 19.60 14.68 44",
+  "steep": 0.95,
+  "level": 0.0,
+  "full": 1.0,
+  "whole": true
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly 10.47 18.07 22.91 10.58 16.62 14.92 44",
+  "steep": 0.84,
+  "level": 0.0,
+  "full": 1.0,
+  "whole": true
+ },
+ {
+  "kind": "wall",
+  "mesh": "real/hohenecken.vmsh",
+  "view": "fly 4.79 15.36 -22.61 1.47 14.76 -15.33 44",
+  "steep": 0.97,
+  "level": 0.0,
+  "full": 1.0,
+  "whole": true
+ }
+]
